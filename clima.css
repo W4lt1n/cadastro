@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f2f2f2;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 20px;
+    width: 350px;
+    border-radius: 10px;
+}
+
+form label {
+    margin-top: 10px;
+}
+
+form input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    background: #0080ff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card {
+    margin-top: 30px;
+    padding: 20px;
+    width: 350px;
+    background: white;
+    border-radius: 10px;
+}
+
+/* CORES DO CLIMA */
+.temp-frio {
+    color: blue;
+    font-weight: bold;
+}
+
+.temp-ameno {
+    color: green;
+    font-weight: bold;
+}
+
+.temp-quente {
+    color: red;
+    font-weight: bold;
+}
